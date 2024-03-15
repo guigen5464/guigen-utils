@@ -7,28 +7,23 @@
     <groupId>work.guigen.projects</groupId>
     <artifactId>guigen-utils</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>all-utils</module>
+    </modules>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
-        <!--    <guigen.projects.version>2.1.1</guigen.projects.version>-->
+        <guigen.projects.version>2.1.7</guigen.projects.version>
     </properties>
 
     <dependencies>
-        <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-web -->
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
-            <version>3.2.1</version>
-        </dependency>
-
-        <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <version>1.18.30</version>
-            <scope>provided</scope>
+            <groupId>work.guigen.projects</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>${guigen.projects.version}</version>
         </dependency>
         <!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
         <dependency>
@@ -37,58 +32,17 @@
             <version>5.10.1</version>
             <scope>test</scope>
         </dependency>
-
-        <!-- slf4j-->
-        <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-api -->
+        <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
         <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-api</artifactId>
-            <version>2.0.9</version>
-        </dependency>
-        <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-simple -->
-        <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-simple</artifactId>
-            <version>2.0.9</version>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.30</version>
+            <scope>provided</scope>
         </dependency>
 
-        <!-- guigen -->
-        <!--    <dependency>-->
-        <!--      <groupId>work.guigen.projects</groupId>-->
-        <!--      <artifactId>commons-io</artifactId>-->
-        <!--      <version>${guigen.projects.version}</version>-->
-        <!--    </dependency>-->
-        <!--    <dependency>-->
-        <!--      <groupId>work.guigen.projects</groupId>-->
-        <!--      <artifactId>commons-lang</artifactId>-->
-        <!--      <version>${guigen.projects.version}</version>-->
-        <!--    </dependency>-->
-        <!--    <dependency>-->
-        <!--      <groupId>work.guigen.projects</groupId>-->
-        <!--      <artifactId>mock</artifactId>-->
-        <!--      <version>${guigen.projects.version}</version>-->
-        <!--    </dependency>-->
     </dependencies>
 
-    <dependencyManagement>
-        <dependencies>
-            <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-dependencies -->
-            <dependency>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-dependencies</artifactId>
-                <version>3.2.1</version>
-                <type>pom</type>
-                <scope>provided</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
     <repositories>
-        <repository>
-            <id>nexus</id>
-            <name>nexus</name>
-            <url>http://nexus.guigen.work/repository/maven-public/</url>
-        </repository>
         <!--        https://developer.aliyun.com/mvn/guide-->
         <repository>
             <id>aliyunmaven</id>
